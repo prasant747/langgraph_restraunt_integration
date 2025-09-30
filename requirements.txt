@@ -1,0 +1,14 @@
+langchain_openai
+langgraph
+os
+dotenv
+json
+re
+typing
+requests
+fastapi
+pydantic
+uvicorn
+langchain
+python-dotenv
+openai
